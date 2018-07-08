@@ -1,8 +1,5 @@
 Welcome to the LewanSoul-xArm wiki!
 
-# Heading
+1. Dispatch Timer
 
-A paragraph.
-
-1. item
-2. item
+`List<DispatcherTimer> dispatchTimers` is declared in MainWindow.cs only for 
